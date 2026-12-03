@@ -1,7 +1,4 @@
   
 # LINUX-BASIC
 
-
-
-   
  .. 
